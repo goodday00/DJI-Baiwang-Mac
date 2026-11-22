@@ -4,6 +4,8 @@
 
 一款面向 DJI 第一代 4G 增强图传模块（Baiwang，VID `0x2ca3` / PID `0x4006`）的 macOS 桌面应用。
 
+项目主页与更新说明：<https://brbrhu.com/4g-dongle-manager/>（English: <https://brbrhu.com/en/4g-dongle-manager/>）
+
 > 当前为早期版本。修改网络服务顺序或蜂窝制式前请理解其影响；应用不会也不能放大模块的射频发射功率。
 
 ## 功能
